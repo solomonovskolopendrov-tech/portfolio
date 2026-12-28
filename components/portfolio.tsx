@@ -50,6 +50,24 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
+    tags: ["edtech", "website", "ux-ui", "ai"],
+    title: "Syng | Синергия",
+    description:
+      "Провёл редизайн сайта онлайн-школы английского языка, переработал структуру и тексты, разработал дизайн-систему и визуальный язык бренда, автоматизировал вёрстку и производство графики с помощью AI.",
+    image: "/syng-website.webp",
+    imageAlt: "Страница курса английского языка для взрослых на сайте Syng",
+    href: "https://english.synergy.ru/",
+  },
+  {
+    tags: ["edtech", "ux-ui", "fullstack", "ai"],
+    title: "Synergy Kids 2.0",
+    description:
+      "Разработал новую визуальную концепцию и дизайн-систему онлайн-школы, спроектировал и реализовал сайт с интерактивными анимациями, каталогом программ и динамическими тарифами с помощью AI-агентов.",
+    image: "/synergy-kids-2.webp",
+    imageAlt: "Первый экран сайта онлайн-школы Synergy Kids для детей 4–17 лет",
+    href: "https://course.synergykids.ru/home-new",
+  },
+  {
     tags: ["mining", "landing", "ux-ui", "fullstack"],
     title: "Ubit",
     description:
@@ -66,15 +84,6 @@ const PROJECTS: Project[] = [
     image: "/project-case-2.webp",
     imageAlt: "Превью второго проекта",
     href: "https://english.synergy.ru/sinergiya_probnyj_lesson",
-  },
-  {
-    tags: ["edtech", "landing", "ux-ui", "illustration"],
-    title: "Synergy Kids",
-    description:
-      "Собрал лендинг для родителей, разработал иллюстративный стиль с гиперболизацией проблемных состояний и систему его воспроизводства, довёл проект до запуска.",
-    image: "/project-case-3.webp",
-    imageAlt: "Превью третьего проекта",
-    href: "https://softskills.synergykids.ru/diagnostics",
   },
   {
     tags: ["real estate", "landing", "ux-ui", "premium"],
