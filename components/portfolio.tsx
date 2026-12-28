@@ -60,7 +60,7 @@ const PROJECTS: Project[] = [
   },
   {
     tags: ["edtech", "ux-ui", "fullstack", "ai"],
-    title: "Synergy Kids 2.0",
+    title: "Synergy Kids",
     description:
       "Разработал новую визуальную концепцию и дизайн-систему онлайн-школы, спроектировал и реализовал сайт с интерактивными анимациями, каталогом программ и динамическими тарифами с помощью AI-агентов.",
     image: "/synergy-kids-2.webp",
